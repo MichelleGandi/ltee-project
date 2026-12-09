@@ -11,6 +11,7 @@ authors:
 repository-code: "https://github.com/MichelleGandi/ltee-project"
 license: MIT
 version: 1.1.0
+doi: "10.5281/zenodo.25014202"
 date-released: "2026-12-09"
 keywords:
   - reproducibility
